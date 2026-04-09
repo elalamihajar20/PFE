@@ -1,0 +1,375 @@
+body{
+  font-family: Arial;
+  margin:0;overflow-x: hidden;
+  background-image:url("./images/WhatsApp Image 2026-03-27 at 13.39.50.jpeg");
+  background-size:cover;
+  background-repeat:no-repeat;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+  background:rgb(255,115,0);
+  align-items:center;
+  position:relative;
+  padding:15px;
+  display:flex;
+  justify-content:space-between;
+  z-index:10;
+}
+
+.navbar h2{
+  position:absolute;
+  left:50%;
+  transform:translate(-50%);
+  color:white;
+}
+
+.navbar ul{
+  display:flex;
+  gap:20px;
+  margin-left:auto;
+  list-style:none;
+}
+
+.navbar a{
+  color:black;
+  text-decoration:none;
+}
+
+.navbar a:hover{
+  color:darkred;
+}
+
+/* ================= DROPDOWN ================= */
+
+.dropdown{
+  position:relative;
+  cursor:pointer;
+}
+
+.dropdown-menu{
+  position:absolute;
+  top:40px;
+  right:0;
+  background:rgba(0,0,0,0.85);
+  backdrop-filter:blur(10px);
+  border-radius:10px;
+  padding:10px 0;
+  display:flex;
+  flex-direction:column;
+  min-width:200px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.dropdown-menu a{
+  color:white;
+  padding:10px 15px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.dropdown-menu a:hover{
+  background:rgb(255,115,0);
+  color:black;
+}
+
+/* ================= ACCUEIL ================= */
+
+.accueil-bg{
+  min-height:100vh;
+  background:url("https://images.unsplash.com/photo-1529336953121-ad5a0d43d0d2") no-repeat center;
+  background-size:cover;
+  display:flex;
+  align-items:center;
+}
+
+/* الصفحة */
+
+.about-container{
+  display:flex;
+  width:100%;
+  min-height:80vh;
+  padding:40px;
+  backdrop-filter:blur(5px);
+}
+
+/* اليسار */
+
+.about-left{
+  flex:1;
+  padding-right:40px;
+  color:white;
+}
+
+.about-left h1{
+  font-size:40px;
+  margin-bottom:20px;
+}
+
+.about-left p{
+  font-size:18px;
+  line-height:1.6;
+}
+
+/* اليمين */
+
+.about-right{
+  flex:1;
+  background:rgba(0,0,0,0.5);
+  border-radius:10px;
+  padding:25px;
+  color:white;
+}
+
+.about-right h2{
+  text-align:center;
+  margin-bottom:15px;
+}
+
+.about-right ul{
+  list-style:none;
+  padding:0;
+}
+
+.about-right li{
+  padding:8px 0;
+  border-bottom:1px solid rgba(255,255,255,0.3);
+}
+
+/* ================= FORM ================= */
+
+.form-box{
+  backdrop-filter:blur(10px);
+  padding:30px;
+  width:350px;
+  margin:auto;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.2);
+  margin-top:5%;
+}
+
+.form-box input{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+}
+
+.form-box button{
+  padding:12px 25px;
+  background:rgb(255,115,0);
+  color:white;
+  border:2px solid rgb(255,115,0) ;
+  border-radius:25px ; /* هنا كيولي مقوّس */
+  cursor:pointer;
+  transition:0.3s;
+  font-size:16px;
+  display: block;
+  margin: 20px auto;
+  font-size: 20px;
+}
+
+/* منين تقربي الماوس */
+.form-box button:hover{
+  background:black;
+  transform:scale(1.05);
+  color:rgb(255,115,0);
+ 
+}
+
+/* ================= INPUT ================= */
+
+input{
+  padding:10px 15px;
+  border:1px solid #cccccc;
+  border-radius:12px;
+  outline:none;
+  font-size:14px;
+  width:200px;
+}
+
+/* ================= GRID ================= */
+
+.grid{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  justify-content:center;
+}
+
+.card{
+  border:1px solid #ccc;
+  padding:10px;
+  text-align:center;
+  width:200px;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  backdrop-filter:blur(10px);
+  color:white;
+}
+
+.card img{
+  width:100%;
+  height:100%;
+  border-radius:8px;
+  margin-bottom:10px;
+}
+
+/* ================= TITLES ================= */
+
+h1{
+  color:rgb(255,115,0);
+}
+
+h2{
+  text-align:center;
+  color:rgb(255,115,0);
+}
+
+h3{
+  color:white;
+}
+
+p{
+  margin-right:17%;
+  background: black;
+  color: white;
+}
+
+.popup{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.8);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.popup img{
+  width:400px;
+  border-radius:10px;
+}
+.card img{
+  width:100%;
+  height:100%;
+  border-radius:8px;
+  margin-bottom:10px;
+  transition: transform 0.3s ease;
+}
+
+.card img:hover{
+  transform: scale(1.1);
+}
+textarea{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:1px solid #ccc;
+  border-radius:12px;
+  outline:none;
+  font-size:14px;
+  min-height:120px;
+  resize:none;
+}
+.qr {
+  width: 300px; /* كبرنا الحجم شوية */
+  margin-top: 1px;
+  margin-left: 90px; /* زدت شوية على اليسار باش تمشي لليمين */
+  border-radius: 10px;
+}
+
+/* ================= MEDIA QUERIES (MOBILE) ================= */
+
+@media (max-width: 768px) {
+  
+  /* 1. Navbar: n-rdiwha t-ban m9adda */
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px;
+  }
+
+  .navbar h2 {
+    position: static; /* n-7iydu l-absolute bach may-tghatach */
+    transform: none;
+    margin-bottom: 10px;
+  }
+
+  .navbar ul {
+    margin-left: 0;
+    padding: 0;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+    font-size: 14px;
+  }
+
+  /* 2. About Section: rdiha wahed taht wahed */
+  .about-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .about-left {
+    padding-right: 0;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .about-left h1 {
+    font-size: 28px;
+  }
+
+  .about-right {
+    width: 100%;
+  }
+
+  /* 3. Form: i-akhod 100% dyal l-3ard f l-mobile */
+  .form-box {
+    width: 90%; /* i-khlli chwia dyal l-espace f l-jnab */
+    margin-top: 20px;
+    padding: 20px;
+  }
+
+  /* 4. Grid & Cards */
+  .grid {
+    gap: 15px;
+  }
+
+  .card {
+    width: 140px; /* n-sghrou l-cards chwia bach i-jiw 2 f l-ster */
+  }
+
+  /* 5. QR Code & Popups */
+  .qr {
+    margin-left: 0;
+    display: block;
+    margin: 20px auto; /* i-ji f l-wasst */
+    width: 80%;
+  }
+
+  .popup img {
+    width: 90%; /* bach mat-khrejch 3la l-écran */
+  }
+
+  p {
+    margin-right: 0; /* n-7iydu dak l-margin l-kbir */
+    padding: 10px;
+    text-align: center;
+  }
+}
+
+/* ================= MEDIA QUERIES (VERY SMALL PHONES) ================= */
+@media (max-width: 480px) {
+  .navbar ul {
+    flex-wrap: wrap; /* ila kant l-menu twila t-hbet l-taht */
+    justify-content: center;
+  }
+  
+  .about-left h1 {
+    font-size: 24px;
+  }
+}
